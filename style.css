@@ -240,6 +240,7 @@ h4 {
   -webkit-overflow-scrolling: touch;
   scrollbar-width: none;
   padding: 4px 2px 12px;
+  scroll-padding-inline: 2px;
 }
 
 .snap-track::-webkit-scrollbar {
